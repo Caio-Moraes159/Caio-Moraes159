@@ -2,7 +2,7 @@
 
 - 🔭 Trabalhando como Desenvolverdor
 - 📖 Graduado em Ciências da Computação - Barão de Mauá/Ribeirão Preto - SP
-- 🌱 Estudando C++, Java, HMTL, CSS, React, Ruby e Rails, Flutter e Dart.
+- 🌱 Estudando C++, Java, HMTL, CSS, React, Ruby e Rails, Flutter, Dart, Astro, Typescript e AWS.
 - 🖥️ Trabalho com Ruby, Ruby on Rails, javacript, Flutter e Dart.
 
 ##
