@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&width=435&lines=Hi%2C+my+name+is+Caio+Moraes!)](https://git.io/typing-svg)
 
-- 🔭 Trabalhando como Desenvolverdor
+- 🔭 Desenvolvedor Full Stack | Ruby on Rails • Python • React • C++ • JAVA | IA Aplicada (LLMs & RAG) & Infrastructure Cloud (AWS, Azure)
 - 📖 Graduado em Ciências da Computação - Barão de Mauá/Ribeirão Preto - SP
 - 🌱 Estudando C++, Java, HMTL, CSS, React, Ruby e Rails, Python, Flutter, Dart, Astro, Typescript e AWS.
 - 🖥️ Trabalho com Ruby, Ruby on Rails, javacript, Flutter e Dart.
